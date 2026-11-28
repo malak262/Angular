@@ -1,4 +1,4 @@
-<h2>Catalogue des produits</h2>
+<h2>Catalogue</h2>
 
 @for (produit of produits(); track produit.id) {
   <app-produit-card
@@ -7,11 +7,21 @@
   />
 }
 
-<h2>Mon panier</h2>
+<hr>
+
+<h2>Panier</h2>
 
 <p>Nombre d'articles : {{ panier.nombre() }}</p>
 
-<p>Total : {{ panier.total() }} DH</p>
+<p>Somme des prix : {{ panier.total() }} DH</p>
+
+@for (article of panier.articles(); track $index) {
+  <p>{{ article.nom }} - {{ article.prix }} DH</p>
+}
+
+@if (panier.nombre() === 0) {
+  <p>Le panier est vide</p>
+}
 
 <button (click)="panier.vider()">
   Vider le panier

@@ -1,28 +1,71 @@
-ul {
-  list-style: none;
-  padding: 15px;
-  background: #f3e8ff;
+:host {
+  display: block;
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #f5f7fa;
   border-radius: 10px;
+  font-family: Arial, sans-serif;
 }
 
-li {
-  background: white;
-  padding: 12px;
-  margin-bottom: 8px;
-  border-radius: 8px;
+h1, h2, h3 {
+  color: #34495e;
 }
 
-.empty {
-  text-align: center;
-  font-style: italic;
-  color: gray;
+input[type="text"] {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin: 5px;
+  width: 60%;
+}
+
+input[type="checkbox"] {
+  cursor: pointer;
+  accent-color: #27ae60;
 }
 
 button {
-  padding: 10px 20px;
-  background: #a020f0;
+  background-color: #3498db;
   color: white;
   border: none;
-  border-radius: 6px;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 5px;
   cursor: pointer;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  background-color: white;
+  padding: 15px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+li button {
+  background-color: #e74c3c;
+}
+
+li button:hover {
+  background-color: #c0392b;
+}
+
+p {
+  color: #34495e;
+  font-weight: bold;
 }

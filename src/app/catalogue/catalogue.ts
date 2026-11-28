@@ -5,6 +5,7 @@ import { PanierService } from '../panier.service';
 
 @Component({
   imports: [ProduitCard],
+  providers: [PanierService],
   selector: 'app-catalogue',
   styleUrl: './catalogue.scss',
   templateUrl: './catalogue.html',
